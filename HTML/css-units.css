@@ -1,0 +1,106 @@
+/* div{ /* Element selector(HTML tag element is a keyword)   -- Element selctor is an third one to be used
+    height: 100px;
+    width: 500px;
+    background-color: aquamarine;
+} */
+
+@font-face {
+    font-family: "Dancing Script", cursive;
+    src: url("./DancingScript-VariableFont_wght.otf"); /* Font-Family -- used by download which can work in offline
+                                                          but the file wants to be OTF(Open Type format).
+                                                           default is TTF(True type format) we need to convert it to OTF*/
+}
+
+#units{
+    color: blue; /* Id selector(# is a keyword)  -- Id selctor is an first one to be used (eg) Blue color
+                                                       --> chartreuse in (heading1(class selector)) 
+                                                       --> brown in element selector*/ 
+}
+
+.heading{
+    color: teal; /* Class selctor(. is a keyword)    -- Class selctor is an second one to be used*/
+    font-family: "Dancing Script", cursive;
+}
+
+.absolute{
+    height: 100px;
+    width: 500px;
+    background-color: aquamarine;
+}
+
+.relative{
+    height: 25vh;
+    width: 50vw;
+    background-color: blueviolet;
+}
+
+h1{
+    color: brown;
+}
+
+.heading1{
+    color: chartreuse;
+    font-family: "Dancing Script", cursive; /* Font-Family-- Used by link with embedded code in HTML Heading. It will work only in online */
+}
+
+.percentage{ 
+    width: 50%; /* percentage work based on parent width and heigh(50% refers to parent size and apply it's percentage value)*/
+    height: 50%;
+    background-color:red;
+}
+
+.borders{
+    /* border-style: solid;  --this applies for all four side */
+    border-top-style: dashed; /* --this applies for top  side */
+    border-bottom-style: dotted; /* --this applies for bottom  side */
+    border-right-style: solid; /* --this applies for right side */
+    border-left-style: double; /* --this applies for left  side */
+    border-top-color: rgb(74, 160, 87); /* -- as border style colours also apply */
+    border-width: 2px;
+    /* border-color: brown; */
+    border-radius: 10px;
+    border: 5px solid red; /* Short-Hand which has three values(width, style(required), Colour) */
+    padding: 25px; /*It is used to update space inside Border  --AS same as Border it is also have property to update one side with (Padding-top, padding-right, padding-left, padding-bottom) */
+    margin: 200px; /*It is used to update space outside Border --AS same as Padding it is also have property to update one side with (Margin-top, Margin-right, Margin-left, Margin-bottom) */
+}
+
+.circle{ /* We can make circle with border radius with Square */
+    background-color: brown;
+    width: 200px;
+    height: 200px;
+    border-radius: 100px;
+}
+
+/* Display Element:
+             1) display: block --> It will convert inline to block element
+             2) display: inline --> It will convert block to inline element
+             3) display: none --> It will Hide a element in UI*/
+
+.overflow-text{
+    height: 100px;
+    width: 250px;
+    border: 2px solid brown;
+    margin-top: 15px;
+    overflow: auto; /* Overflow is used to add scroll to make the text visible in particular space.It has four
+     value (Visible(default which makes overfloe), Hidden((used to hide overflow values), 
+     auto and scroll(both add scroll bar but auto add only if required but scroll add scroll bar default even it not required) */
+}
+
+.font-text{
+    font-size: 20px; /* used to increase/decrease the font size */
+    font-weight: 600; /* used to bold/unbold the text value  which has values of(100,200,300...900etc)*/
+    font-style:italic;/* used to make font style normal/italic */
+}
+
+.font-family{
+    font-family: sans-serif; /* it is used to style the text similar like word doc. 
+    it has five values(Serif(Default), sans-sarif, Monospace, Cursive and Fantasy) 
+    this values are default brower supporting fonts. If we need some other fonts we need to download*/ 
+}
+
+.background{
+    background-image: url("https://tse2.mm.bing.net/th/id/OIP.N2e1cVH6BqLFQimFAMhSCQHaEo?cb=thvnextc1&rs=1&pid=ImgDetMain&o=7&rm=3"); /*We are using this with online link */
+    /* background-image: url("./2e29001cc0b6b80e6ef912134edb5df8.webp"); Used to load background image(In this type we used downloaded image) */
+    background-size: 500px auto; /* This is used to set background images width and heigh (auto will set based given another value) */
+    background-repeat: no-repeat;
+}

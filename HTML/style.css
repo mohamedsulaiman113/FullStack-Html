@@ -1,0 +1,42 @@
+h1{
+    color: red;
+    background-color: rgb(208, 232, 240);
+    /* width: fit-content; */
+    text-align: center; /*Right, Left*/
+   /* text-decoration-line: overline underline; /* line-through 
+    text-decoration-color: rgb(255, 0, 149);
+    text-decoration-style: dashed; /* Solid, Dotted, Wavy Double
+    text-decoration-thickness: 5px; /* %,Auto */ 
+    text-decoration: overline underline green solid 1px; /* This is shorthand property which has four value (decoration line(required),
+                                                               decoration color(opt), decoration style(opt), decoration thickness(opt)) */
+}
+ a{
+    text-decoration-line: none;
+ }
+
+ p{
+    text-transform: capitalize;/* UpperCase, LowerCase */
+    text-indent: 100px; /* Which is used to indent(move the first word from left to right) */
+    letter-spacing: 3px; /* Used to increse/decrease the letter space */
+    line-height: 2.2; /* used to increase/decraese the line height(The value will be in decimal value(pointed value)) */
+    word-spacing: 10px; /* Used to increse/decrease the Word space */
+    /* white-space: pre-wrap; */
+ }
+
+body{
+    background-color: azure;
+}
+
+label{
+    color: wheat;
+    background-color: black;
+}
+
+h2{
+    text-shadow: 5px 5px 5px rgb(91, 51, 51); /* It is used to shadow the text which has four value
+                                         (horizontal value, vertical value, blur value, colour) */
+}
+
+span{
+    text-transform: uppercase;
+}

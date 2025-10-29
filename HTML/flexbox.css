@@ -1,0 +1,27 @@
+.flex-box{
+    display: flex; /* This is the main property and value to enable flex box layout*/
+    border: 2px solid black;
+    height: 70vh;
+    flex-direction: row; /* It is used to align the layout. it has four values(row(Default- Left to right), row-reverse(Right to left),
+                             column (top to bottom), column-reverse(bottom to top)) */
+    flex-wrap: wrap; /* It is used to wrap the element(sub containers). It has three values(Wrap, Wrap-reverse, NoWrap(Default))*/
+    justify-content: space-evenly; /* It is used with Main axis(X-axis) to align. It has 6 values 
+    (Flex-Start(default - start from left top), Flex-End(move the element to right end(It will not mirror like(row-reverse))), Center,
+    Space-between(1st and last will fix at it's end and space create between all equally), space-around(both side will have same space),
+    space-evenly(Similar like space-around but it merge both in between spaces(all space will be wqual)))*/
+    align-items: center; /* similar like justify-content it will work with cross axis(Yaxis). values(flex-start, flex-end, center) */
+}
+
+.child-containers{
+    width: 125px;
+    height: 100px;
+    background-color: green;
+    margin-left: 15px;
+    margin-bottom: 10px;
+}
+
+.self-align{
+    align-self: flex-start; /* It is similar like Align-item which works in cross axis(y axis) but 
+                               it will work for child element which used to move perticular element(child-container) 
+                               Values(flex-start, flex-end, center)*/
+}

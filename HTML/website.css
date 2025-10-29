@@ -1,0 +1,172 @@
+body{ /* Here we are using element selector as body tag is used only one in html file */
+    margin: 0px; /* Body has default user agent style of 8px. we are making it to 0px to avoid scrollbar */
+}
+
+.containers{
+    /* border: 2px solid blue; */
+    height: 35vh;
+    box-sizing: border-box; /* This property used to include the border value with in the given space. inour case it border will set under 35vh */
+    margin: 8px;
+}
+
+.flex{
+    display: flex;
+    flex-direction: row !important; /* To avoid default override based on line we use !important which is priority over others */
+}
+
+.flex-column{
+    display: flex;
+    flex-direction: column;
+}
+
+.middle-container{
+    /* border: 2px solid blue; */
+    height: 24vh;
+    box-sizing: border-box;
+    margin-left: 8px;
+    margin-right: 8px;
+}
+
+.heading{
+    /* border: 2px solid; */
+    height: 100% !important;
+    width: 75%;
+    box-sizing: border-box;
+}
+
+.image{ 
+    width: 25%;
+}
+
+.heading-Title{ /* Here we didn't use flex in it's parent propery (.heading) as it can be handle with column(one beloe another) pattern */
+    /* border: 2px solid green; */
+    height: 40%;
+    box-sizing: border-box;
+    /* display: flex; */
+    flex-direction: column; /* Default Css style apply based on the line eg) the style at line override by style at line 5 (refer .flex above) */
+}
+
+.heading-content{
+    height: 60%;
+}
+
+.width-8-percent{
+    width: 8%;
+}
+
+.width-15-percent{
+    width: 15%;
+}
+
+.width-77-percent{
+    width: 77%;
+}
+
+.justify-around{
+    justify-content: space-around;
+}
+
+.footer-Iamge{
+    /* border: 2px solid yellow; */
+    height: 70%;
+    box-sizing: border-box;
+}
+
+.height-15-percent{
+    height: 15%;
+}
+
+/* .heading img{ /* this is known as child propery style. This will work in the property(heading) which has tag of <img> 
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Used to exactly fit the image in the space 
+    object-position: center; /* used to position the image 
+} */
+
+.fit-image{
+    width: 100%;
+    height: 100%;
+    object-fit: cover; 
+    object-position: center;
+}
+
+.img-radius{
+    border-radius: 60px;
+}
+.heading-values{
+    /* border: 2px solid purple; */
+    height: 50%;
+    box-sizing: border-box;
+}
+
+.center{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.zero-margin{
+    margin: 0;
+}
+
+.textalign{
+    text-align: center;
+}
+
+.padding-10{
+    padding: 10px;
+}
+
+@media screen and (max-width: 480px) {
+
+    .heading{
+        width: 50%;
+    }
+
+    .heading-Title{
+        height: 60%;
+        flex-wrap: wrap;
+    }
+
+    .heading-content{
+        height: 40%;
+    }
+
+    .padding-10{
+        padding-left: 5px;
+    }
+
+    .height-50{
+        height: 50% !important;
+    }
+
+    .width-8-percent{
+        order: 1;
+    }
+
+    .width-15-percent{
+        order: 2;
+    }
+
+    .width-77-percent{
+        order: 3;
+        width: 100%;
+    }
+
+    .width-90-percent{
+        width: 90%;
+        margin: 2%;
+    }
+
+    .flex-wrap{
+        flex-wrap: wrap;
+    }
+
+    .fontsize{
+        font-size: 75%;
+    }
+
+    .img-radius{
+        border-radius: 100px;
+    }
+}
